@@ -1,0 +1,226 @@
+<html>  
+<head>  
+  <meta charset="UTF-8">
+  <title>Search- Eco-Ride</title>  
+  <style>  
+    body {  
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background-color: #ffffff;
+      color: #003366;
+    }
+
+    /* HEADER */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #e6f5f2;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 40px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #00796b;
+      font-weight: 500;
+    }
+
+    nav .btn {
+      background-color: #00bfa5;
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 20px;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      background: linear-gradient(to bottom right, #a7ffeb, #e0f7fa);
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      color: #004d40;
+      margin-bottom: 30px;
+    }
+
+    .search-box {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .search-box input,
+    .search-box select {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      min-width: 180px;
+    }
+
+    .search-box a {
+      background-color: #00bfa5;
+      border: none;
+      color: white;
+      padding: 12px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* POPULAR ROUTES SECTION */
+    .routes-section {
+      max-width: 800px;
+      margin: 60px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .routes-section h2 {
+      font-size: 1.8rem;
+      color: #004d40;
+      margin-bottom: 30px;
+    }
+
+    .routes-list {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid #d9d9d9;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    /* Route Item */
+    .route-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 18px;
+      text-decoration: none;
+      color: #003366;
+      font-size: 1.1rem;
+      border-bottom: 1px solid #eee;
+      transition: background 0.2s ease;
+      cursor: pointer;
+    }
+
+    .route-item:hover {
+      background-color: #e6f5f2;
+    }
+
+    .route-item:last-child {
+      border-bottom: none;
+    }
+
+    .arrow {
+      font-size: 22px;
+      color: #00796b;
+    }
+/* FOOTER */
+.footer {
+  background-color:#004d40;
+  color: white;
+   display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.footer h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+.footer a{
+  margin-top: 30px;
+  color: white;
+}
+.footer h4 {
+  color:  white;
+  margin-bottom: 10px;
+}
+
+</style>  
+</head>  
+
+<body> 
+<header>
+    <div class="navbar">
+      <div class="logo">
+        <img src="images\logo2.png" alt="Eco-Ride Logo">
+        <h1>Eco-Ride</h1>
+      </div>
+      <nav>
+        <a href="publish.html" class="btn">Publish a Ride</a>
+        <a href="Eco-ride_home.html" class="btn">Profile</a>
+      </nav>
+    </div>
+</header> 
+
+<section class="hero">
+    <h2>Your pick of rides at low prices</h2>
+
+    <div class="search-box">
+      <input type="text" id="fromInput" placeholder="Leaving from">
+      <input type="text" id="toInput" placeholder="Going to">
+      <input type="date">
+      <select>
+        <option>1 passenger</option>
+        <option>2 passengers</option>
+        <option>3 passengers</option>
+        <option>4 passengers</option> 
+        <option>5 passengers</option>
+      </select>
+     <a href="search1.html" class="btn">Search</a>
+
+    </div>
+</section>
+<section class="routes-section">
+    <h2>Travel for less on these popular routes</h2>
+
+    <div class="routes-list">
+
+        <a class="route-item" onclick="fillRoute('New Delhi','Chandigarh')">
+            New Delhi → Chandigarh
+            <span class="arrow">›</span>
+        </a>
+<a class="route-item" onclick="fillRoute('Mumbai','Pune')">
+            Mumbai → Pune
+            <span class="arrow">›</span>
+        </a>
+        <a class="route-item" onclick="fillRoute('New Delhi','Jaipur')">
+            New Delhi → Mumbai
+            <span class="arrow">›</span>
+        </a>
+
+           
+</div>
+</section>
+<script>
+function fillRoute(from, to) {
+    document.getElementById("fromInput").value = from;
+    document.getElementById("toInput").value = to;
+    document.querySelector(".hero").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+<div class="footer">
+<h4>Find out more-</h4>
+<a href="about.html">Who we are?</a>
+<a href="how.html">How does Eco-Ride work?</a>
+<a href="help.html">Help Centre</a>
+<div class="footer">
+<h3>Go anywhere with Eco-Ride~</h3>
+</div>
+
+</div>
+</body>  
+</html>

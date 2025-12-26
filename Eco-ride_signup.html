@@ -1,0 +1,108 @@
+<html>
+<head>
+  <title>Sign Up - Eco-ride</title>
+
+  <style>
+    /* GLOBAL BODY STYLES */
+body {
+  background: linear-gradient(to bottom right, #a7ffeb, #e0f7fa); /* eco gradient */
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding-top: 100px;
+  margin: 0;
+  color: #003366;
+}
+
+/* SIGN-UP BOX */
+.box {
+  background-color: #f5fffd; /* soft mint white */
+  width: 400px;
+  padding: 30px;
+  margin: auto;
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(0, 191, 165, 0.4); /* soft teal glow */
+}
+
+/* INPUT FIELDS */
+input[type="text"],
+input[type="password"],
+input[type="email"] {
+  width: 90%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  }
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="email"]:focus {
+  border-color: #00bfa5;
+  box-shadow: 0 0 5px rgba(0, 191, 165, 0.5);
+}
+
+/* BUTTON */
+button {
+  padding: 12px 25px;
+  background-color: #00bfa5;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+   width: 95%;
+}
+
+button:hover {
+  background-color: #00796b;
+  }
+
+/* LOGIN LINK */
+.login-link {
+  margin-top: 20px;
+}
+
+.login-link a {
+  color: #00796b;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 480px) {
+  .box {
+    width: 90%;
+    padding: 25px;
+  }
+}
+
+  </style>
+</head>
+<body>
+<form action="Eco-ride_signup.php" method="post">
+
+  <!-- Sign Up form starts here -->
+  <div class="box">
+    <h1>Create Account</h1>
+          <input type="text" placeholder="Enter Full Name" name="name" required><br>
+      <input type="email" placeholder="Enter Email" name="email" required><br>
+      <input type="text" placeholder="Choose Username" name="username" required><br>
+      <input type="password" placeholder="Create Password" name="password" required><br>
+      <button type="submit">Sign Up</button>
+    </form>
+
+    <div class="login-link">
+      Already have an account? <a href="Eco-ride_home.html">Login</a>
+Back <a href="dummyproject.html" class="btn">Home</a>
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search - Eco-Ride</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background-color: #ffffff;
+      color: #003366;
+    }
+
+    /* HEADER */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #e6f5f2;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logo img {
+      width: 40px;
+    }
+
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #00796b;
+      font-weight: 500;
+    }
+
+    nav .btn {
+      background-color: #00bfa5;
+      color: #fff;
+      padding: 8px 15px;
+      border-radius: 20px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    nav .btn:hover {
+      background-color: #00796b;
+    }
+
+        .background-image {
+      background-image: url("images/fade.jpg"); 
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+      padding: 0 20px;
+    }
+
+        .background-image::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      z-index: 0;
+    }
+
+    .background-image * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .background-image h2 {
+      font-size: 1.8rem;
+      font-weight: 600;
+      max-width: 700px;
+      line-height: 1.4;
+      margin-bottom: 30px;
+    }
+
+    .text-content {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .text-content input,
+    .text-content select {
+      padding: 12px 15px;
+      border: none;
+      border-radius: 5px;
+      min-width: 180px;
+      outline: none;
+    }
+
+    .swap-btn {
+      background-color: #00bfa5;
+      border: none;
+      color: white;
+      font-size: 20px;
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .swap-btn:hover {
+      background-color: #00796b;
+    }
+
+    .background-image h3 {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #fff;
+    }
+
+    .background-image nav {
+      margin-top: 20px;
+    }
+
+    .background-image nav .btn {
+      background-color: #00bfa5;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 20px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: background 0.3s;
+    }
+
+    .background-image nav .btn:hover {
+      background-color: #00796b;
+    }
+
+    /* Make it responsive */
+    @media (max-width: 600px) {
+      .text-content {
+        flex-direction: column;
+      }
+      .swap-btn {
+        order: -1;
+      }
+    }
+/* FEATURES */
+.features {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 60px 30px;
+  background-color: #f5fffd;
+}
+
+.feature {
+  max-width: 300px;
+  text-align: center;
+  margin: 20px;
+}
+
+.feature h3 {
+  color: #00796b;
+  margin-bottom: 10px;
+}
+
+.feature p {
+  color: #555;
+}
+/* FEATS */
+.feats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 60px 30px;
+  background-color: #f5fffd;
+  color: #00796b;
+}
+/* FOOTER */
+.footer {
+  background-color:#004d40;
+  color: white;
+   display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+.footer h3 {
+  color: white;
+  margin-bottom: 10px;
+}
+.footer p {
+  color: white;
+}
+.footer h4 {
+  color:  white;
+  margin-bottom: 10px;
+}
+</style>
+</head>
+<body>
+
+    <header>
+    <div class="navbar">
+      <div class="logo">
+        <img src="images/logo2.png" alt="Eco-Ride Logo">
+        <h1>Eco-Ride</h1>
+      </div>
+      <nav>
+        <a href="search.html" class="btn">Search</a>
+        <a href="Eco-ride_home.html" class="btn">Profile</a>
+      </nav>
+    </div>
+  </header>
+
+    <section class="background-image">
+    <h2>Become an Eco-Ride driver and save on travel costs by sharing your ride with passengers.</h2>
+
+    <div class="text-content">
+      <input type="text" id="from" placeholder="Leaving from">
+      <button class="swap-btn" onclick="swapPlaces()">⇅</button>
+      <input type="text" id="to" placeholder="Going to">
+      <select>
+        <option>1 passenger</option>
+        <option>2 passengers</option>
+        <option>3 passengers</option>
+        <option>4 passengers</option>
+        <option>5 passengers</option>
+      </select>
+    </div>
+
+    <h3>Save up to ₹1,624 on your first ride.</h3>
+
+    <nav>
+      <a href="publish.html" class="btn">Publish a Ride</a>
+    </nav>
+  </section>
+<script>
+    function swapPlaces() {
+      const from = document.getElementById("from");
+      const to = document.getElementById("to");
+      const temp = from.value;
+      from.value = to.value;
+      to.value = temp;
+    }
+  </script>
+<section class="feats">
+ <div class="feat">
+<h1>Drive. Share. Save.</h1>
+</div>
+</selection>
+<section class="features">
+ <div class="feature">
+<h3>Drive.</h3>
+<p>Keep your plans! Hit the road just as you anticipated and make the most of your vehicle’s empty seats.</p>
+</div>
+<div class="feature">
+<h3>Share.</h3>
+<p>Travel with good company. Share a memorable ride with travellers from all walks of life.</p>
+</div>
+<div class="feature">
+<h3>Save.</h3>
+<p>Tolls, petrol, electricity… Easily divvy up all the costs with other passengers.</p>
+</div>
+</selection>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ride Options | Eco-Ride</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Poppins, Arial, sans-serif;
+    background:#f7f9fb;
+}
+.navbar{
+    padding:20px 50px;
+    background:#e6f5f2;
+    font-size:22px;
+    font-weight:600;
+}
+.hero{
+    background:#b9fff2;
+    padding:60px;
+    text-align:center;
+    font-size:28px;
+    font-weight:600;
+}
+.container{
+    max-width:900px;
+    margin:30px auto;
+}
+.ride-card{
+    background:#fff;
+    border-radius:12px;
+    padding:20px;
+    margin-bottom:15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+.route{
+    font-weight:600;
+}
+.price{
+    font-size:22px;
+    color:#0077ff;
+}
+.btn{
+    background:#00bfa5;
+    color:#fff;
+    border:none;
+    padding:10px 16px;
+    border-radius:6px;
+    cursor:pointer;
+}
+.btn:hover{
+    background:#009e8a;
+}
+</style>
+</head>
+
+<body>
+
+<div class="navbar">Eco-Ride</div>
+
+<div class="hero">Your pick of rides at low prices</div>
+
+<div class="container" id="rides">Loading rides...</div>
+
+<script>
+fetch("search1.php")
+.then(res => res.json())
+.then(rides => {
+    const container = document.getElementById("rides");
+    container.innerHTML = "";
+
+    rides.forEach(ride => {
+        container.innerHTML += `
+        <div class="ride-card">
+            <div>
+                <div class="route">${ride.from_location} → ${ride.to_location}</div>
+                <div>Departure: ${ride.departure_time}</div>
+            </div>
+
+            <div>
+                <div class="price">₹${ride.price}</div>
+                <form action="book_ride.php" method="POST">
+                    <input type="hidden" name="ride_id" value="${ride.id}">
+                    <button type="submit" class="btn">Book Ride</button>
+                </form>
+            </div>
+        </div>`;
+    });
+});
+</script>
+
+</body>
+</html>
